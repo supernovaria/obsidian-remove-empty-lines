@@ -1,0 +1,23 @@
+{
+	"name": "obsidian-remove-empty-lines",
+	"version": "1.0.0",
+	"description": "Obsidian plugin: remove empty lines from a file, selection, heading section or paragraph.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+	},
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin"
+	],
+	"author": "supernovaria",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^26.6.12",
+		"builtin-modules": "^3.3.0",
+		"esbuild": "^0.28.2",
+		"obsidian": "^1.16.0",
+		"typescript": "^5.9.3"
+	}
+}

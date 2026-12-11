@@ -1,0 +1,10 @@
+{
+	"id": "remove-empty-lines",
+	"name": "Remove Empty Lines",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Remove empty and whitespace-only lines from the current file, a selection, a heading section, or the current paragraph.",
+	"author": "supernovaria",
+	"authorUrl": "https://github.com/supernovaria",
+	"isDesktopOnly": false
+}
